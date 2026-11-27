@@ -1,0 +1,2 @@
+# Coin Flip – projektna pravila
+Brez samodejnih metov, brez spreminjanja verjetnosti. En klik = en neodvisen met (crypto.getRandomValues). First to Three in Three in a Row. Po zaključku glavni gumb ostane zaklenjen; nova odločitev je ločen gumb nad kovancem in ne sproži meta. Brez napisov na kovancu, dve kovinski barvi, temno modra paleta potrjenega prototipa. Animacija 1400 ms, rotateY, upoštevaj reduced motion. Brez zunanjih odvisnosti. Ne posegaj v Libelo. Pred objavo zaženi teste in spremeni verzijo cache ob posodobitvah.
